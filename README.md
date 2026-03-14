@@ -1,1 +1,1 @@
-# temp_spoiler
+iirc it was like 7 or so moves until the opponent stops having sensible king moves, and the point of the puzzle is realising when the opponent stops being able to do anything useful you have infinite turns to chase down the last passed pawn and deal with the rest of the board
